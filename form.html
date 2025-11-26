@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formularze</title>
+</head>
+
+<body>
+    <form action="form-action.php" method="post">
+        <label for="name">Imię:</label>
+        <input type="text" id="name" name="name" required /><br /><br />
+
+        <label for="lastname">Nazwisko:</label>
+        <input type="text" id="lastname" name="lastname" /><br /><br />
+
+        <label for="avatar">Avatar URL:</label>
+        <input type="text" id="avatar" name="avatar" /><br /><br />
+
+        <button type="submit">Wyślij</button>
+    </form>
+
+    <span>Właściwość <b>$_POST['']</b></span>
+</body>
+
+</html>
